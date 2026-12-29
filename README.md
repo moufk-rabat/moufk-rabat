@@ -5,7 +5,7 @@
 I'm an Information Technology student at the **Syrian Virtual University** and a **Junior Full-Stack Developer** based in Damascus, Syria. I specialize in building responsive web applications with **React.js** and backend services with **Python (Django / FastAPI)** and **SQL**, backed by hands-on training in **Cybersecurity & System Administration**.
 
 - 🎓 **Education:** B.Sc. in Information Technology (2022 – Present) | Technical Institute – Electrical Engineering, Damascus University
-- 🏆 **Certifications:** Meta Full-Stack Developer Specialization • IBM Cybersecurity Analyst • Google AI Essentials
+- 🏆 **Certifications:** Meta Full Stack Developer (Front-End & Back-End) • Google AI Essentials • IBM Cybersecurity Fundamentals
 - 📫 **Reach me:** [moufkrabat@gmail.com](mailto:moufkrabat@gmail.com)
 
 ---
